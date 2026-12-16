@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="8"/>
+        <attribute name="authors" value="777"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-16 05:28:09 "/>
+        <attribute name="created" value="Nzc3O0hPTUUtUEM7MjAyNi0xMi0xNjsiMDU6MjY6NTkgIjsxODU2"/>
+        <attribute name="edited" value="Nzc3O0hPTUUtUEM7MjAyNi0xMi0xNjsiMDU6Mjg6MDkgIjsyOzE5NjI="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="soni" type="Integer" array="False" size=""/>
+            <declare name="jami" type="Integer" array="False" size=""/>
+            <input variable="soni"/>
+            <assign variable="jami" expression="soni * 3000"/>
+            <output expression="jami" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="10"/>
+        <attribute name="authors" value="777"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-16 05:32:17 "/>
+        <attribute name="created" value="Nzc3O0hPTUUtUEM7MjAyNi0xMi0xNjsiMDU6MzA6MzcgIjsxODQ3"/>
+        <attribute name="edited" value="Nzc3O0hPTUUtUEM7MjAyNi0xMi0xNjsiMDU6MzI6MTYgIjsxOzE5NTQ="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b, P" type="Real" array="False" size=""/>
+            <input variable="a"/>
+            <input variable="b"/>
+            <assign variable="P" expression="2 * (a + b)"/>
+            <output expression="P" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
